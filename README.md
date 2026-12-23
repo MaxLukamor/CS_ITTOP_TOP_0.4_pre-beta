@@ -66,10 +66,10 @@ python -m PyInstaller --onefile --noconsole --add-binary "game_core.dll;." --nam
 Этот вариант подходит для запуска напрямую через интерпретатор Python без сборки `.exe`:
 
 1. Поместите файлы **`main.py`** и скомпилированную библиотеку **`game_core.dll`** в одну общую папку.
-2. Убедитесь, что в системе установлена библиотека `pygame`:
-   ```bash
-   pip install pygame
-   ```
+2. Убедитесь, что в системе установлены все необходимые библиотеки:
+   
+   - Pygame (https://pypi.org/project/pygame/)
+   
 3. Откройте командную строку (`cmd`) в папке с файлами игры (можно ввести `cmd` в адресную строку проводника и нажать `Enter`).
 4. Запустите игру командой:
    ```bash
@@ -98,6 +98,6 @@ python -m PyInstaller --onefile --noconsole --add-binary "game_core.dll;." --nam
 | **ОС** | Windows 10 / 11 (x64) | Windows 11 (64-bit) |
 | **Процессор** | Любой 2-ядерный процессор (Intel Core i3 / AMD Ryzen 3 или старше) | Intel Core i7-12700K / AMD Ryzen 7 7800X3D |
 | **Оперативная память** | 2 ГБ ОЗУ | 32 ГБ ОЗУ (DDR5) |
-| **Видеокарта** | Любая встроенная графика (Intel HD Graphics) | NVIDIA GeForce RTX 4080 / AMD Radeon RX 7900 XTX (16 ГБ VRAM) |
+| **Видеокарта** | Любая встроенная графика | NVIDIA GeForce RTX 4080 / AMD Radeon RX 7900 XTX (16 ГБ VRAM) |
 | **Место на диске** | 50 МБ свободного места | 150 ГБ на высокоскоростном NVMe SSD |
 | **Сеть** | Локальная сеть (Wi-Fi / LAN) или Radmin VPN | Широкополосное интернет-соединение |
